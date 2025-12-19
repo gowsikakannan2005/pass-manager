@@ -1,0 +1,72 @@
+body.dark {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.dark .noteCard,
+.dark .formContainer,
+.dark .header,
+.dark .authCard,
+.dark .emptyState {
+  background: #0f3460 !important;
+  color: #e0e0e0;
+  border-color: #1a1a2e !important;
+}
+
+.dark .noteTitle,
+.dark h1,
+.dark h2,
+.dark h3 {
+  color: #e0e0e0 !important;
+}
+
+.dark .noteContent,
+.dark .userName {
+  color: #b0b0b0 !important;
+}
+
+.dark .input,
+.dark .textarea,
+.dark .searchInput,
+.dark .filterSelect,
+.dark .unlockInput,
+.dark .inputGroup input {
+  background: #16213e !important;
+  color: #e0e0e0 !important;
+  border-color: #1a1a2e !important;
+}
+
+.dark .input::placeholder,
+.dark .textarea::placeholder,
+.dark .searchInput::placeholder,
+.dark .unlockInput::placeholder,
+.dark .inputGroup input::placeholder {
+  color: #888 !important;
+}
+
+.dark .filterBtn {
+  background: #16213e !important;
+  color: #b0b0b0 !important;
+}
+
+.dark .filterBtn.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+}
+
+.dark .timestamp,
+.dark .emptyState p {
+  color: #888 !important;
+}
+
+.dark .privateCheckbox {
+  background: #16213e !important;
+}
+
+.dark .lockMessage {
+  background: #1a1a2e !important;
+  border-left-color: #ffc107 !important;
+}
+
+.dark .lockMessage p {
+  color: #ffc107 !important;
+}
